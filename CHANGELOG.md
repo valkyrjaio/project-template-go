@@ -1,6 +1,14 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-go/compare/v26.0.34...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-go/compare/v26.0.35...26.x)
+
+## [v26.0.35](https://github.com/valkyrjaio/project-template-go/compare/v26.0.34...v26.0.35) - 2026-12-18
+
+* [Workflow] ci: Run the cherry-pick when a pull request merges by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/project-template-go/pull/114
+* [Workflow] ci: Update .github workflow refs to v26.28.2 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-go/pull/122
+* [Workflow] ci: Update .github workflow refs to v26.28.3 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-go/pull/123
+* [Workflow] ci: Update .github workflow refs to v26.29.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-go/pull/125
+* [Dependency] build: Update Go dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-go/pull/127
 
 ## [v26.0.34](https://github.com/valkyrjaio/project-template-go/compare/v26.0.33...v26.0.34) - 2026-12-17
 
